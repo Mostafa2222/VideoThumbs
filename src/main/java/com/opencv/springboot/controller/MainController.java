@@ -12,10 +12,6 @@ import java.io.IOException;
 import java.util.ArrayList;
 import java.util.List;
 
-
-/**
- * Created by frkn on 15/01/2017.
- */
 @RestController
 public class MainController {
 
